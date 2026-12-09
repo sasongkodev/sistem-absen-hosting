@@ -1,0 +1,118 @@
+{
+  "index.html": {
+    "file": "assets/index-DX9T3Hrk.js",
+    "name": "index",
+    "src": "index.html",
+    "isEntry": true,
+    "css": [
+      "assets/index-D8QOnMXY.css"
+    ],
+    "assets": [
+      "assets/login-employees-B4Y_IIIH.jpg",
+      "assets/inter-cyrillic-ext-wght-normal-BOeWTOD4.woff2",
+      "assets/inter-cyrillic-wght-normal-DqGufNeO.woff2",
+      "assets/inter-greek-ext-wght-normal-DlzME5K_.woff2",
+      "assets/inter-greek-wght-normal-CkhJZR-_.woff2",
+      "assets/inter-vietnamese-wght-normal-CBcvBZtf.woff2",
+      "assets/inter-latin-ext-wght-normal-DO1Apj_S.woff2",
+      "assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+      "assets/fira-code-cyrillic-ext-400-normal-txZ9Fk_1.woff2",
+      "assets/fira-code-cyrillic-ext-400-normal-Buh61xzB.woff",
+      "assets/fira-code-cyrillic-400-normal-UC0NFL4U.woff2",
+      "assets/fira-code-cyrillic-400-normal-dc1q3VD7.woff",
+      "assets/fira-code-greek-ext-400-normal-DR7mBgIM.woff2",
+      "assets/fira-code-greek-ext-400-normal-DSPUheWg.woff",
+      "assets/fira-code-greek-400-normal-B2Gh_Y8s.woff2",
+      "assets/fira-code-greek-400-normal-DobhaxvF.woff",
+      "assets/fira-code-symbols2-400-normal-_QEZCEwe.woff",
+      "assets/fira-code-latin-ext-400-normal-KSMg0QLl.woff2",
+      "assets/fira-code-latin-ext-400-normal-DG73JjOf.woff",
+      "assets/fira-code-latin-400-normal-DGosTW8U.woff2",
+      "assets/fira-code-latin-400-normal-C-QZfXAs.woff"
+    ]
+  },
+  "node_modules/@fontsource-variable/inter/files/inter-cyrillic-ext-wght-normal.woff2": {
+    "file": "assets/inter-cyrillic-ext-wght-normal-BOeWTOD4.woff2",
+    "src": "node_modules/@fontsource-variable/inter/files/inter-cyrillic-ext-wght-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/inter/files/inter-cyrillic-wght-normal.woff2": {
+    "file": "assets/inter-cyrillic-wght-normal-DqGufNeO.woff2",
+    "src": "node_modules/@fontsource-variable/inter/files/inter-cyrillic-wght-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/inter/files/inter-greek-ext-wght-normal.woff2": {
+    "file": "assets/inter-greek-ext-wght-normal-DlzME5K_.woff2",
+    "src": "node_modules/@fontsource-variable/inter/files/inter-greek-ext-wght-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/inter/files/inter-greek-wght-normal.woff2": {
+    "file": "assets/inter-greek-wght-normal-CkhJZR-_.woff2",
+    "src": "node_modules/@fontsource-variable/inter/files/inter-greek-wght-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/inter/files/inter-latin-ext-wght-normal.woff2": {
+    "file": "assets/inter-latin-ext-wght-normal-DO1Apj_S.woff2",
+    "src": "node_modules/@fontsource-variable/inter/files/inter-latin-ext-wght-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2": {
+    "file": "assets/inter-latin-wght-normal-Dx4kXJAl.woff2",
+    "src": "node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2"
+  },
+  "node_modules/@fontsource-variable/inter/files/inter-vietnamese-wght-normal.woff2": {
+    "file": "assets/inter-vietnamese-wght-normal-CBcvBZtf.woff2",
+    "src": "node_modules/@fontsource-variable/inter/files/inter-vietnamese-wght-normal.woff2"
+  },
+  "node_modules/@fontsource/fira-code/files/fira-code-cyrillic-400-normal.woff": {
+    "file": "assets/fira-code-cyrillic-400-normal-dc1q3VD7.woff",
+    "src": "node_modules/@fontsource/fira-code/files/fira-code-cyrillic-400-normal.woff"
+  },
+  "node_modules/@fontsource/fira-code/files/fira-code-cyrillic-400-normal.woff2": {
+    "file": "assets/fira-code-cyrillic-400-normal-UC0NFL4U.woff2",
+    "src": "node_modules/@fontsource/fira-code/files/fira-code-cyrillic-400-normal.woff2"
+  },
+  "node_modules/@fontsource/fira-code/files/fira-code-cyrillic-ext-400-normal.woff": {
+    "file": "assets/fira-code-cyrillic-ext-400-normal-Buh61xzB.woff",
+    "src": "node_modules/@fontsource/fira-code/files/fira-code-cyrillic-ext-400-normal.woff"
+  },
+  "node_modules/@fontsource/fira-code/files/fira-code-cyrillic-ext-400-normal.woff2": {
+    "file": "assets/fira-code-cyrillic-ext-400-normal-txZ9Fk_1.woff2",
+    "src": "node_modules/@fontsource/fira-code/files/fira-code-cyrillic-ext-400-normal.woff2"
+  },
+  "node_modules/@fontsource/fira-code/files/fira-code-greek-400-normal.woff": {
+    "file": "assets/fira-code-greek-400-normal-DobhaxvF.woff",
+    "src": "node_modules/@fontsource/fira-code/files/fira-code-greek-400-normal.woff"
+  },
+  "node_modules/@fontsource/fira-code/files/fira-code-greek-400-normal.woff2": {
+    "file": "assets/fira-code-greek-400-normal-B2Gh_Y8s.woff2",
+    "src": "node_modules/@fontsource/fira-code/files/fira-code-greek-400-normal.woff2"
+  },
+  "node_modules/@fontsource/fira-code/files/fira-code-greek-ext-400-normal.woff": {
+    "file": "assets/fira-code-greek-ext-400-normal-DSPUheWg.woff",
+    "src": "node_modules/@fontsource/fira-code/files/fira-code-greek-ext-400-normal.woff"
+  },
+  "node_modules/@fontsource/fira-code/files/fira-code-greek-ext-400-normal.woff2": {
+    "file": "assets/fira-code-greek-ext-400-normal-DR7mBgIM.woff2",
+    "src": "node_modules/@fontsource/fira-code/files/fira-code-greek-ext-400-normal.woff2"
+  },
+  "node_modules/@fontsource/fira-code/files/fira-code-latin-400-normal.woff": {
+    "file": "assets/fira-code-latin-400-normal-C-QZfXAs.woff",
+    "src": "node_modules/@fontsource/fira-code/files/fira-code-latin-400-normal.woff"
+  },
+  "node_modules/@fontsource/fira-code/files/fira-code-latin-400-normal.woff2": {
+    "file": "assets/fira-code-latin-400-normal-DGosTW8U.woff2",
+    "src": "node_modules/@fontsource/fira-code/files/fira-code-latin-400-normal.woff2"
+  },
+  "node_modules/@fontsource/fira-code/files/fira-code-latin-ext-400-normal.woff": {
+    "file": "assets/fira-code-latin-ext-400-normal-DG73JjOf.woff",
+    "src": "node_modules/@fontsource/fira-code/files/fira-code-latin-ext-400-normal.woff"
+  },
+  "node_modules/@fontsource/fira-code/files/fira-code-latin-ext-400-normal.woff2": {
+    "file": "assets/fira-code-latin-ext-400-normal-KSMg0QLl.woff2",
+    "src": "node_modules/@fontsource/fira-code/files/fira-code-latin-ext-400-normal.woff2"
+  },
+  "node_modules/@fontsource/fira-code/files/fira-code-symbols2-400-normal.woff": {
+    "file": "assets/fira-code-symbols2-400-normal-_QEZCEwe.woff",
+    "src": "node_modules/@fontsource/fira-code/files/fira-code-symbols2-400-normal.woff"
+  },
+  "src/assets/login-employees.jpg": {
+    "file": "assets/login-employees-B4Y_IIIH.jpg",
+    "src": "src/assets/login-employees.jpg"
+  }
+}

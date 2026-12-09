@@ -1,0 +1,27 @@
+{
+  "name": "wahyupuji/theme-admin",
+  "version": "1.0.0",
+  "description": "Template admin & absensi karyawan (React + Tailwind CSS v4) sebagai paket vendor Laravel 13.",
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": "^8.3",
+    "illuminate/support": "^12.0|^13.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "WahyuPuji\\ThemeAdmin\\": "laravel/src/",
+      "WahyuPuji\\ThemeAdmin\\Database\\Seeders\\": "laravel/database/seeders/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "WahyuPuji\\ThemeAdmin\\ThemeAdminServiceProvider"
+      ]
+    }
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
+

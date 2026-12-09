@@ -1,0 +1,41 @@
+<?php
+
+declare(strict_types=1);
+
+namespace WahyuPuji\ThemeAdmin\Models;
+
+use App\Models\User;
+use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Relations\HasMany;
+
+class OfficeLocation extends Model
+{
+    protected $fillable = [
+        'name',
+        'address',
+        'latitude',
+        'longitude',
+        'radius_meters',
+        'is_active',
+    ];
+
+    protected function casts(): array
+    {
+        return [
+            'latitude' => 'float',
+            'longitude' => 'float',
+            'radius_meters' => 'integer',
+            'is_active' => 'boolean',
+        ];
+    }
+
+    public function users(): HasMany
+    {
+        return $this->hasMany(User::class);
+    }
+
+    public function attendances(): HasMany
+    {
+        return $this->hasMany(Attendance::class);
+    }
+}

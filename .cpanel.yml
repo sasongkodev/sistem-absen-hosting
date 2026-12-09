@@ -1,0 +1,11 @@
+---
+deployment:
+  tasks:
+    - export APP_PATH=$HOME/sistem-absen
+    - export PUBLIC_PATH=$HOME/siap.wahyupuji.com
+    - /bin/mkdir -p $APP_PATH $PUBLIC_PATH
+    - /bin/cp -R sistem-absen/app sistem-absen/bootstrap sistem-absen/config sistem-absen/database sistem-absen/resources sistem-absen/routes sistem-absen/storage sistem-absen/vendor sistem-absen/artisan sistem-absen/composer.json $APP_PATH/
+    - /bin/mkdir -p $APP_PATH/storage/framework/views $APP_PATH/storage/framework/sessions $APP_PATH/storage/framework/cache/data $APP_PATH/storage/logs $APP_PATH/bootstrap/cache
+    - test -f $APP_PATH/.env || /bin/cp sistem-absen/.env.production.example $APP_PATH/.env
+    - /bin/cp -R sistem-absen/public/. $PUBLIC_PATH/
+    - /bin/chmod -R 775 $APP_PATH/storage $APP_PATH/bootstrap/cache

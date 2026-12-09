@@ -5,7 +5,7 @@ use Illuminate\Http\Request;
 
 define('LARAVEL_START', microtime(true));
 
-$basePath = __DIR__.'/..';
+$basePath = is_dir(__DIR__.'/../vendor') ? __DIR__.'/..' : __DIR__.'/../sistem-absen';
 
 if (file_exists($maintenance = $basePath.'/storage/framework/maintenance.php')) {
     require $maintenance;
